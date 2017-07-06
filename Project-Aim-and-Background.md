@@ -1,0 +1,19 @@
+# Project Aim: Supporting the OpenStreetMap Community to Map the Regional Bike Route System with Brussels Government Reference Geodata
+
+**The problem: **Having accurate geodata available that can be used freely through an opendata usage licences without by third parties is difficult because open data is usually supplied by voluntary mappers. The world’s foremost repository for open geodata that serves as a user friendly map and map editor but also providing raw data is OpenStreetMap (OSM). OSM contributors often rely on publicly available datasets provided by governments (termed reference geodata), however in most cases data cannot be directly incorporated in OSM because of quality issues largely deriving from geometric generalisation and incompatible attribute data. OSM users can then simply compare reference geodata to guide their editing in OSM, however with expansive and complex datasets this will prove difficult along contributors working voluntarily. 
+**The technical solution:** developing a system that supports OSM contributors through a informational interface and/ or direct technical support that analyses large reference geodatasets with OSM data by identifying gaps and conflicts in geodata.
+ 
+# Background to the Regional Cycling Network and OSM cycling route data in Brussels
+## Brussels’ government cycling data
+The ICR or GFR (Itinéraires Cyclables Régionaux/ Gewestelijke FietsRoutes) is the regional bike network that spans across the Brussels Capital Region. Most of the routes are tracks or lanes along the regular streets of the city. This network will be the future regional express network with dedicated lanes for longer distance journeys. This network is the responsibility of Brussels Mobility of the regional government. 
+ 
+The Brussels government provides a reference geodataset of their regional cycling network. The data is presented as a map and when one navigates the menu, selects fiets/velo and then GFR/ICR the map of the regional bike routes can be shown in addition to links to download the data in the data formats of CSV, Shapefile (SHP), KML, WMS, and WFS, with metadata (only available in Dutch).
+ 
+The data provided contains the geometry of the network. The geometric is broken up into segments and therefore individual routes are not defined as a continuous route. This network is made up of unique routes that are identified by routes a short string that is alphanumeric and colours that are defined by HTML codes. Individual route names may have sub parts that are defined by a letter beginning with the alphabetic ascending sequence. 
+ 
+## OpenStreetMap cycling data for Brussels
+Bike routes are either relations or tags on ‘highways’ in OpenStreetMap is any road, route, way, or thoroughfare on land which connects one location to another and has been paved or otherwise improved to allow travel by some conveyance, including motorised vehicles, cyclists, pedestrians, etc. For users of OSM it would be important to understand the elements OSM data and more importantly for cycling geodata, how they are defined as relations and tags to the geometric ways. 
+ 
+OSM is a community driven endeavour that creates map data but also maintain wikis documenting their work. In Belgium the community have documented mapping conventions, including for cycling routes. The three regions of Belgium have different regional systems and mapping work is documented for reach, including for the Brussels Capital Region. According to the mapping convention used by the community in the country, the network is termed a local cycling network (LCN) and not a regional cycling network (RCN). This type of network is treated as a relation to geometric ways in OSM. The OSM community has already created individual relations of bike data for individual routes however a brief overview comparing OSM and Brussel’s government dataset reveal clear gaps in OSM geodata coverage.
+ 
+# Project objectives
