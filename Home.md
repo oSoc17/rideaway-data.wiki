@@ -1,6 +1,6 @@
 Welcome to the rideaway-data wiki!
 
-# Useful link :
+# Useful links :
 
 * Tags to use for the relations : <https://wiki.openstreetmap.org/wiki/Tag:network=lcn>
 * Information about cycling mapping in OSM : <https://wiki.openstreetmap.org/wiki/Bicycle>
