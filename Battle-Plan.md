@@ -1,4 +1,4 @@
-# Battle plan
+# Battle Plan
 
 ## Week 2
 
