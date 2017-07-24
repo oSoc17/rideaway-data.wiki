@@ -10,9 +10,9 @@ The front-end makes use of openlayers.
 # Installation
 * Install Python version 2
 * Install the following dependencies with `pip`:
-  - django:  'pip install django'
-  - geojson: 'pip install geojson'
-  - pyproj: 'pip install pyproj'
+  - django:  `pip install django`
+  - geojson: `pip install geojson`
+  - pyproj: `pip install pyproj`
 * Install the PyOsmium library from [here](https://github.com/osmcode/pyosmium)
 * run the install script (only works on ubuntu)
 
