@@ -11,7 +11,7 @@ The front-end makes use of openlayers.
 ## Scraping of osm data
 
 ## Comparison
-
+We scrape the data from open street map using overpass-turbo. The scrapping is done in *scrapping.py*
 ### Missing geometries
 Missing geometries are extracted in *program.cs*. It uses methods from the NTS topology suite.
 
