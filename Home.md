@@ -7,6 +7,7 @@ The tool can be viewed here: https://cyclenetworks.osm.be/
 We used Django to serve the webpages and the comparison is written in C#. The install scripts only works on ubuntu.
 The front-end makes use of openlayers.
 # Workings
+
 ## Scraping of osm data
 
 ## Comparison
