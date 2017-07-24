@@ -40,7 +40,7 @@ We scrape the data from OpenStreetMap using the [Overpass API](http://overpass-a
 
 #### Missing geometries
 
-Missing geometries are extracted in *program.cs*. It uses methods from the [NTS Topology Suite](https://github.com/NetTopologySuite/NetTopologySuite).
+Missing geometries are extracted in *program.cs*. It uses methods from the [NTS Topology Suite](https://github.com/NetTopologySuite/NetTopologySuite) (binaries included).
 
 #### Missing tags
 
