@@ -10,9 +10,9 @@ The front-end makes use of openlayers.
 # Installation
 * Install Python version 2
 * Install the following dependencies with `pip`:
-  - django
-  - geojson
-  - pyproj
+  - django:  'pip install django'
+  - geojson: 'pip install geojson'
+  - pyproj: 'pip install pyproj'
 * Install the PyOsmium library from [here](https://github.com/osmcode/pyosmium)
 * run the install script (only works on ubuntu)
 
@@ -25,7 +25,7 @@ An executable file *NTS-BufferingTest.exe* NTS will be built in the bin/Release 
 Everything comes together in the src/script folder. The main script does all the preprocessing and creates the outputted comparison. 
 
 ## Scraping of osm data
-We scrape the data from open street map using overpass API. The scrapping is done in *scrapping.py*
+We scrape the data from open street map using overpass API. The scraping is done in *scraper.py*
 
 ## Comparison
 ### Missing geometries
