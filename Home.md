@@ -7,17 +7,18 @@ The tool can be viewed here: https://cyclenetworks.osm.be/
 We use [Django](https://www.djangoproject.com/) to serve the webpages, [Python](https://www.python.org/) for the comparison pipeline and the geometrical comparison is written in C#. The install scripts only works on Ubuntu based distributions. The front-end makes use of [OpenLayers](https://openlayers.org/).
 
 ## Installation
-
 * Install Python version 2
 * Install the following dependencies with `pip`:
   - django:  `pip install django`
   - geojson: `pip install geojson`
   - pyproj: `pip install pyproj`
 * Install the PyOsmium library from [here](https://github.com/osmcode/pyosmium)
-* Run the `install.sh` script (Ubuntu only) or install following software manually:
+* Run the `install.sh` script or install following software manually:
   - flatpak: `apt install flatpak`
   - mono-devel: `apt install mono-devel`
   - monodevelop: `flatpak install --user --from https://download.mono-project.com/repo/monodevelop.flatpakref`
+
+The webtool can be started by running the Django development server or by setting up a web server like Apache or NGINX. To run the script periodically, a cron job should be set-up to run `main.py` (e.g. every 15 minutes).
 
 ## Compiling and running
 
