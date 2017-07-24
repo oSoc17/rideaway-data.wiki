@@ -26,7 +26,7 @@ cd to the *nts* folder to execute following steps.
   
 Building can be done with: `flatpak run --command=/app/bin/xbuild com.xamarin.MonoDevelop /p:Configuration=Release`
 
-An executable file *NTS-BufferingTest.exe* NTS will be built in the bin/Release folder. This can be executed with `mono NTS-BufferingTest.exe $input1 $input2 $input3`.
+An executable file *NTS-BufferingTest.exe* NTS will be built in the bin/Release folder. This can be executed with `mono NTS-BufferingTest.exe *input1* *input2* *output*`.
 
 ## Workings
 
