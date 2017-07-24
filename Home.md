@@ -6,8 +6,17 @@ The tool can be viewed here: https://cyclenetworks.osm.be/
 
 We used Django to serve the webpages and the comparison is written in C#. The install scripts only works on ubuntu.
 The front-end makes use of openlayers.
+
 # Installation
-All the necessary tools are included in the installation script.  
+* Install Python version 2
+* Install the following dependencies with `pip`:
+  - django
+  - geojson
+  - pyproj
+* Install the PyOsmium library from [here](https://github.com/osmcode/pyosmium)
+* run the install script (only works on ubuntu)
+
+# Compiling and running 
 cd to the *nts* folder to execute following steps.  
 Building can be done with: `flatpak run --command=/app/bin/xbuild com.xamarin.MonoDevelop /p:Configuration=Release`
 An executable file *NTS-BufferingTest.exe* NTS will be built in the bin/Release folder. This can be executed with `mono NTS-BufferingTest.exe $input1 $input2 $input3`.
