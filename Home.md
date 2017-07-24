@@ -25,7 +25,7 @@ An executable file *NTS-BufferingTest.exe* NTS will be built in the bin/Release 
 Everything comes together in the src/script folder. The main script does all the preprocessing and creates the outputted comparison. 
 
 ## Scraping of osm data
-We scrape the data from open street map using overpass-turbo. The scrapping is done in *scrapping.py*
+We scrape the data from open street map using overpass API. The scrapping is done in *scrapping.py*
 
 ## Comparison
 ### Missing geometries
