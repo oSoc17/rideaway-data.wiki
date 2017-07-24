@@ -1,13 +1,22 @@
 # RideAway Data
 
-Welcome to the wiki of the Brussels Mobility 1 team! Our mission is to integrate the data of the Brussels bicycle network provided by the government into [OpenStreetMap](http://www.openstreetmap.org/). This data is available [here](http://data-mobility.brussels/).
+This tool can be used to compare open data sources with open street map data. The aim is to identify missing information in the osm data. The main focus is on missing geometries and missing tags. This tool was first developed to complete the bicycle routes in Brussels.
 
-## Index
+The tool can be viewed here: https://cyclenetworks.osm.be/
 
-* [Battle Plan](https://github.com/oSoc17/rideaway-data/wiki/Battle-Plan)
-* [Project Aim and Background](https://github.com/oSoc17/rideaway-data/wiki/Project-Aim-and-Background)
+We used Django to serve the webpages and the comparison is written in C#. The install scripts only works on ubuntu.
+The front-end makes use of openlayers.
+# Workings
+## Scraping of osm data
 
-## Useful information
+## Comparison
+
+### Missing geometries
+Missing geometries are extracted in *program.cs*. It uses methods from the NTS topology suite.
+
+### Missing tags
+
+# Useful information
 
 ### Links
 
